@@ -16,7 +16,7 @@
 # - No selling or monetizing
 # - No offering as a hosted service (SaaS)
 #
-# Full license available in the LICENSE file in this repository.
+# The Full license available in the LICENSE file in this repository.
 # ------------------------------------------------------------------------------
 
 set -euo pipefail
